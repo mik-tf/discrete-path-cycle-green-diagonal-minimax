@@ -2,7 +2,7 @@
 title: "Exact Closed-Form Active-Core Minimax and Vertex-Spike Supremum for the Discrete Green's Diagonal on Finite Paths and Cycles"
 description: "Exact closed-form minimax and supremum solutions for the worst-case Green's diagonal on finite Robin paths and cycles under a nonnegative vertex budget. Boundary vertex spikes maximize the diagonal, while a unique contiguous active core with an exact discrete singleton phase minimizes it and converges quadratically to the continuum limit."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 05C50 (primary); 34B27, 49R05, 90C47 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837450](https://doi.org/10.5281/zenodo.25837450). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}{Proposition}
@@ -436,7 +436,7 @@ The results cover finite unweighted paths $P_N$ ($N \ge 2$) with positive Robin 
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 project in `lean/`, the zero-libm C99 certifier and Python verification scripts in `code/`, archived logs and checksums in `results/`, figures in `figures/`, and an introduction for non-specialists in `intro/`. The C99 certifier `code/certify_discrete_green.c` compiles cleanly with `-std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin`, emits zero FMA instructions under `objdump -d`, produces byte-identical SHA-256 outputs across `-O0`, `-O2`, and `-fsanitize=undefined,address` on GCC 15.2 (and across `-O0` and `-O2` on GCC 13.3), and passes its paired `--selftest` sabotage harness. Run `make check`, `make c99`, `make figures`, and `make lean` (together with `lake env leanchecker` and `lean-challenge-check`, plus optional GCC 13 cross-verification documented in `README.md`) to reproduce all checks and builds. The code and data are archived at https://github.com/mik-tf/discrete-path-cycle-green-diagonal-minimax; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 project in `lean/`, the zero-libm C99 certifier and Python verification scripts in `code/`, archived logs and checksums in `results/`, figures in `figures/`, and an introduction for non-specialists in `intro/`. The C99 certifier `code/certify_discrete_green.c` compiles cleanly with `-std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin`, emits zero FMA instructions under `objdump -d`, produces byte-identical SHA-256 outputs across `-O0`, `-O2`, and `-fsanitize=undefined,address` on GCC 15.2 (and across `-O0` and `-O2` on GCC 13.3), and passes its paired `--selftest` sabotage harness. Run `make check`, `make c99`, `make figures`, and `make lean` (together with `lake env leanchecker` and `lean-challenge-check`, plus optional GCC 13 cross-verification documented in `README.md`) to reproduce all checks and builds. The code and data are archived at https://github.com/mik-tf/discrete-path-cycle-green-diagonal-minimax (DOI: 10.5281/zenodo.25837450).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

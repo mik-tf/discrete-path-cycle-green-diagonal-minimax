@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837450.svg)](https://doi.org/10.5281/zenodo.25837450)
+
+Archived at [doi:10.5281/zenodo.25837450](https://doi.org/10.5281/zenodo.25837450).
 
 For the $N$-vertex path Laplacian $L$ ($N \ge 2$) with Robin boundary weights $\alpha, \beta > 0$ and a nonnegative vertex budget $\sum_{j=1}^N w_j = M > 0$, this research paper determines the exact global supremum and unique global infimum of the worst-case pointwise Green's diagonal $S_N(w; \alpha, \beta) = \max_j (L + \mathrm{diag}(w))^{-1}_{jj}$, together with the analogous exact formulas on the cycle $C_N$ ($N \ge 3$).
 
@@ -40,7 +44,7 @@ In `lean/`, `Challenge.lean` holds the 12 theorem statements as `sorry` signatur
 
 ## Cite as
 
-Michaël Perreault, *Exact Closed-Form Active-Core Minimax and Vertex-Spike Supremum for the Discrete Green's Diagonal on Finite Paths and Cycles*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Exact Closed-Form Active-Core Minimax and Vertex-Spike Supremum for the Discrete Green's Diagonal on Finite Paths and Cycles*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

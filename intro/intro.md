@@ -2,7 +2,7 @@
 title: "Where to stake a chain: exact balancing for the worst-case Green's diagonal on paths and cycles"
 description: "A plain-language introduction to the exact closed-form minimax and supremum solutions for the worst-case discrete Green's diagonal on finite paths and cycles."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Where to stake a chain"
 
 **Keywords.** discrete Green's function; effective resistance; minimax optimization; finite paths and cycles; Robin Laplacian.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837450](https://doi.org/10.5281/zenodo.25837450). This text is licensed under CC BY 4.0.*
 
 # The voltage at the weakest link {#sec.weakest}
 
