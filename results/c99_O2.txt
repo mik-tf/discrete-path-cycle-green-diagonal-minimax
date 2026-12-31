@@ -1,0 +1,19 @@
+PASS P2_unequal_singleton     N= 2 core=[0,0] S=[0x1.76a2576a2576ap-1,0x1.76a2576a2576bp-1] max_entry_res=0x1.4p-50
+PASS P2_sym_multi             N= 2 core=[0,1] S=[0x1.e79e79e79e79ep-2,0x1.e79e79e79e7ap-2] max_entry_res=0x1.4p-51
+PASS P5_interior_core         N= 5 core=[1,3] S=[0x1.f8993d3d9ea3bp-1,0x1.f8993d3d9ea48p-1] max_entry_res=0x1.0cp-47
+PASS P5_interior_single       N= 5 core=[2,2] S=[0x1.435e50d79435ep+0,0x1.435e50d79435fp+0] max_entry_res=0x1.5p-49
+PASS P8_pilot_smallM          N= 8 core=[2,3] S=[0x1.3cd4d33be976bp+1,0x1.3cd4d33be9774p+1] max_entry_res=0x1.9cp-45
+PASS P8_pilot_largeM          N= 8 core=[0,6] S=[0x1.7a21eaec4e439p-1,0x1.7a21eaec4e448p-1] max_entry_res=0x1.38p-47
+PASS P10_pilot_sym            N=10 core=[1,8] S=[0x1.477cb7be80449p-1,0x1.477cb7be80451p-1] max_entry_res=0x1.3p-48
+PASS P12_pilot_full           N=12 core=[0,11] S=[0x1.1de15f132cbd2p+0,0x1.1de15f132cbdap+0] max_entry_res=0x1.bp-47
+PASS P12_asymmetric           N=12 core=[0,10] S=[0x1.51e7f6fbffb6fp+0,0x1.51e7f6fbffb7bp+0] max_entry_res=0x1.4p-46
+PASS C3_unit                  N= 3 C_N S_inf=[0x1.333333333332bp+0,0x1.333333333333bp+0] S_max=5/3
+PASS C7_pilot                 N= 7 C_N S_inf=[0x1.e63005264cdb2p-1,0x1.e63005264cdc4p-1] S_max=31/14
+PASS C10_pilot                N=10 C_N S_inf=[0x1.c6d62939461fp-1,0x1.c6d62939461fbp-1] S_max=17/6
+PASS C15_even                 N=15 C_N S_inf=[0x1.349b35e523bd1p+0,0x1.349b35e523bddp+0] S_max=62/15
+PASS C16_oddM                 N=16 C_N S_inf=[0x1.4ac1308557fa9p+0,0x1.4ac1308557fb7p+0] S_max=31/7
+PASS P5_triple_tie            N= 5 tied_cores=4 S=[0x1.3333333333333p+0,0x1.3333333333334p+0]
+=== Paired Sabotage Selftest (MT-424) ===
+PASS control_P8_0_6           N= 8 core=[0,6] S=[0x1.7a21eaec4e439p-1,0x1.7a21eaec4e448p-1] max_entry_res=0x1.38p-47
+SELFTEST PASS: control=0, mutants=[1, 1, 1, 6, 10] (all rejected)
+ALL C99 CERTIFICATIONS PASS

@@ -1,0 +1,8 @@
+C99 Interval Certification Summary (discrete-path-cycle-green-diagonal-minimax)
+Source: code/certify_discrete_green.c
+Script: code/run_c99_cert.sh
+Flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+FMA=0
+GCC 15.2.0: -O0 == -O2 == UBSan+ASan (byte-identical SHA-256: e5236f7bd40f8fa5d91ae11882141ff2a85607c8e40c1b3513582834d5e4270d)
+GCC 13.3.0: -O0 == -O2 (byte-identical SHA-256: e5236f7bd40f8fa5d91ae11882141ff2a85607c8e40c1b3513582834d5e4270d)
+Selftest: PASS (control=0, mutants=[1, 1, 1, 6, 10])

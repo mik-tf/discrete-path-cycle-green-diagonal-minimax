@@ -1,0 +1,4 @@
+ok   lean-challenge-check: 12 theorem(s), 110 lines, sha256=a8ea3a014b9d073c038cfa4fe9e898ba09bfffa852a2220918425d970c4f1fa9
+leanchecker Defs exit 0
+leanchecker PathCore exit 0
+leanchecker CycleAndWings exit 0

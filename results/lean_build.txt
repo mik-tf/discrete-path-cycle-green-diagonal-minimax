@@ -1,0 +1,20 @@
+⚠ [18250/18258] Replayed DiscreteGreenMinimax.Defs
+warning: DiscreteGreenMinimax/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18258] Ran DiscreteGreenMinimax.Defs:irArts
+warning: DiscreteGreenMinimax/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18254/18258] Built DiscreteGreenMinimax.PathCore (8.0s)
+✔ [18256/18258] Built DiscreteGreenMinimax (6.1s)
+Build completed successfully (18258 jobs).
+'DiscreteGreenMinimax.tridiagonal_core_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.dual_geometric_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.dual_variational_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.wing_cond_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.wing_cond_strict_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.outer_diag_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.singleton_threshold_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.core_append_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.schur_loss_strict_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.cycle_spike_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.cycle_spike_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGreenMinimax.cycle_uniform_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_BUILD_OK

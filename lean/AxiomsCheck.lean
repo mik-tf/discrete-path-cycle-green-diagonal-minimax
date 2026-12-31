@@ -1,0 +1,14 @@
+import DiscreteGreenMinimax
+
+#print axioms DiscreteGreenMinimax.tridiagonal_core_inverse
+#print axioms DiscreteGreenMinimax.dual_geometric_convolution
+#print axioms DiscreteGreenMinimax.dual_variational_optimality
+#print axioms DiscreteGreenMinimax.wing_cond_recurrence
+#print axioms DiscreteGreenMinimax.wing_cond_strict_anti
+#print axioms DiscreteGreenMinimax.outer_diag_bound
+#print axioms DiscreteGreenMinimax.singleton_threshold_equiv
+#print axioms DiscreteGreenMinimax.core_append_transition
+#print axioms DiscreteGreenMinimax.schur_loss_strict_mono
+#print axioms DiscreteGreenMinimax.cycle_spike_inverse
+#print axioms DiscreteGreenMinimax.cycle_spike_max
+#print axioms DiscreteGreenMinimax.cycle_uniform_inverse

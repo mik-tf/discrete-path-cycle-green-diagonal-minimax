@@ -1,0 +1,31 @@
+{
+  "title": "Exact Closed-Form Active-Core Minimax and Vertex-Spike Supremum for the Discrete Green's Diagonal on Finite Paths and Cycles",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/discrete-path-cycle-green-diagonal-minimax",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Let L be the N-vertex path Laplacian (N &gt;= 2) with Robin boundary weights alpha, beta &gt; 0, and let w &gt;= 0 satisfy the nonnegative vertex-budget constraint sum_{j=1}^N w_j = M &gt; 0. We determine the exact global supremum and unique global infimum of the worst-case pointwise Green's diagonal S_N(w; alpha, beta) = max_j (L + diag(w))^{-1}_{jj}. By strict convexity and Schur-loss monotonicity, the supremum is attained exclusively at one of the two boundary vertex spikes M e_1 or M e_N. The unique infimum is given in closed form by a contiguous active plateau core [l, r] outside which w vanishes, including an exact discrete singleton phase absent in the interior of the continuum limit. The feasibility regions form an exact partition of (alpha, beta, M) &gt; 0, and the rescaled minimax value converges at exact rate O(N^{-2}) to the continuum Robin minimax constant. On the ungrounded cycle C_N (N &gt;= 3), the unique infimum is uniform and the supremum is attained at any single-site ground with value 1/M + floor(N^2 / 4) / N. All algebraic identities, dual optimality inequalities, and cycle formulas are formalized in Lean 4 without sorry, and paired with a zero-libm C99 interval certifier and 50-digit Python checks.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "discrete Green's function",
+    "effective resistance",
+    "minimax optimization",
+    "finite paths and cycles",
+    "Robin Laplacian",
+    "Sobolev constant"
+  ],
+  "language": "eng"
+}
